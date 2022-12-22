@@ -1,3 +1,14 @@
+<?php  
+  session_start();
+  include_once "../conf/conf.php";
+  if(!isset($_SESSION["idPosutlante"]) || $_SESSION["idPosutlante"]==null){
+    print "<script>alert('Acceso invalido! - Inicia Sesion para Acceder');window.location='index.php';</script>";
+    exit();
+  }
+
+
+?>
+
 <!DOCTYPE html>
 <html>
   <head>
@@ -31,32 +42,35 @@
 
      <div class="container-center-horizontal">
       <div class="dashboard screen">
-        <div class="overlap-group4"> 
+        <div class="overlap-group44"> 
 
-
-
-          <div class="align-justify-2">
-            <a class="nav-link" data-widget="pushmenu" href="#" role="button">
-              <img src="https://anima-uploads.s3.amazonaws.com/projects/628805940f1d94aefa20936d/releases/62a34a12a875e505096fc10c/img/align-justify-2@2x.svg">
-            </a>
-          </div>
-          
-          <img
-            class="group"
-            src="https://anima-uploads.s3.amazonaws.com/projects/628805940f1d94aefa20936d/releases/62a738c3c50d8e0f8758cea4/img/group@2x.svg"
-          />
-
-          <div class="overlap-group3">
+          <div class="overlap-group33">
             <img
               class="bell"
               src="https://anima-uploads.s3.amazonaws.com/projects/628805940f1d94aefa20936d/releases/62a34a12a875e505096fc10c/img/bell@2x.svg"
             />
-            <div class="nuevo"><div class="number poppins-semi-bold-white-12px">20</div></div>
+            <div class="nuevo">
+              <div class="number poppins-semi-bold-white-12px">0</div>
+            </div>
+          </div>
+          
+          <div class="titulo">
+            <img src="img/logo_wortika_verde_titulo@2x.svg" />  
           </div>
 
 
+          <div class="align-justify-2">
+            <a class="nav-link" data-widget="pushmenu" id="btnMenu" href="#" role="button">
+              <img src="https://anima-uploads.s3.amazonaws.com/projects/628805940f1d94aefa20936d/releases/62a34a12a875e505096fc10c/img/align-justify-2@2x.svg">
+            </a>
+          </div>
 
-          <div class="frame-3553">
+
+        </div>
+
+
+
+          <div class="frame_principal">
 
               <div class="main-frame">
 
@@ -137,7 +151,10 @@
 
           </div>
 
-        </div>
+
+
+
+
       </div>
     </div>
 
